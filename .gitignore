@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.vscode/
+auth.json
+test_auth.py
+test.ipynb
+todo.md
+references.bib
+Literature_Review.md
+
+# Virtual environments
+.venv
